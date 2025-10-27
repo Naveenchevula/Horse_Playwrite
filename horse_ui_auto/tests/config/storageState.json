@@ -1,0 +1,14 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "https://horseracing-stag.td112.net",
+      "localStorage": [
+        {
+          "name": "_hr_Token",
+          "value": "\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NjEzODc2MDYsImlhdCI6MTc2MTMwMTIwNiwibWV0YWRhdGEiOiJ7XCJ1c2VybmFtZVwiOlwiYWRtaW5fbmF2ZWVuXCIsXCJyb2xlXCI6XCJhZG1pblwiLFwiaXNfcmVhZG9ubHlcIjpmYWxzZSxcInVzZXJfaWRcIjoxMjg5ODg0MDM0ODM3MDMxNjg5fSJ9.o0BBlkWbNV3sSbwtgAueYBs2wVTOE_ASz67ghtLiB4U\""
+        }
+      ]
+    }
+  ]
+}

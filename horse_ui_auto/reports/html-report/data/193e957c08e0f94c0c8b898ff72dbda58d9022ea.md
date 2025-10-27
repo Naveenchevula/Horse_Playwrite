@@ -1,0 +1,695 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e5]:
+  - generic [ref=e8]:
+    - generic [ref=e9]:
+      - text: 
+      - img "logo" [ref=e10]
+      - navigation [ref=e12]:
+        - link "Race Card" [ref=e14] [cursor=pointer]:
+          - /url: /race-card
+        - link "Stats" [ref=e16] [cursor=pointer]:
+          - /url: /horse-stats
+        - link "Horse" [ref=e18] [cursor=pointer]:
+          - /url: /horse
+        - generic [ref=e19]:
+          - link "Work" [ref=e20] [cursor=pointer]:
+            - /url: /comparison
+          - generic [ref=e21]: 
+    - list [ref=e23]:
+      - listitem [ref=e24]:
+        - generic [ref=e25]: 
+        - generic [ref=e26]: 18:21:55 Friday, Oct 24, 2025
+      - listitem [ref=e27]:
+        - generic [ref=e31] [cursor=pointer]: a
+  - main [ref=e32]:
+    - generic [ref=e34]:
+      - navigation [ref=e36]:
+        - list [ref=e37]:
+          - listitem [ref=e38]:
+            - link "Home" [ref=e39] [cursor=pointer]:
+              - /url: /
+            - generic [ref=e41]: 
+          - listitem [ref=e42]:
+            - generic [ref=e43]: Race Card
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e47] [cursor=pointer]:
+            - generic [ref=e48]:
+              - combobox
+            - generic [ref=e51]: 22 Oct - Happy Valley
+            - button "dropdown trigger" [ref=e52]:
+              - img [ref=e54]
+          - generic [ref=e56]:
+            - button "1" [ref=e57] [cursor=pointer]:
+              - generic [ref=e58]: "1"
+            - button "2":
+              - generic: "2"
+            - button "3" [ref=e59] [cursor=pointer]:
+              - generic [ref=e60]: "3"
+            - button "4" [ref=e61] [cursor=pointer]:
+              - generic [ref=e62]: "4"
+            - button "5" [ref=e63] [cursor=pointer]:
+              - generic [ref=e64]: "5"
+            - button "6" [ref=e65] [cursor=pointer]:
+              - generic [ref=e66]: "6"
+            - button "7" [ref=e67] [cursor=pointer]:
+              - generic [ref=e68]: "7"
+            - button "8" [ref=e69] [cursor=pointer]:
+              - generic [ref=e70]: "8"
+            - button "9" [ref=e71] [cursor=pointer]:
+              - generic [ref=e72]: "9"
+        - generic [ref=e74]:
+          - generic [ref=e76]: Race 2- SUCCESS HANDICAP
+          - generic [ref=e77]:
+            - generic [ref=e78]: INFORMATION
+            - generic [ref=e79]:
+              - generic [ref=e80]:
+                - generic [ref=e81]: Wednesday, October 22, 2025, Happy Valley, 19:10
+                - generic [ref=e82]: "\"B\" Course, 1200M"
+                - generic [ref=e83]:
+                  - generic [ref=e84]: "Prize Money: $875,000"
+                  - generic [ref=e85]: "Rating: 40-0"
+                  - generic [ref=e86]: "Class: 5"
+              - img "race" [ref=e88]
+        - generic [ref=e89]:
+          - generic [ref=e90]:
+            - heading "RUNNERS" [level=6] [ref=e91]
+            - generic [ref=e92]:
+              - generic [ref=e93]: J.Pick
+              - textbox [ref=e94]
+              - textbox [ref=e95]
+          - table [ref=e100]:
+            - rowgroup [ref=e101]:
+              - row "No. Origin Horse Age Wt. Draw Gear Jockey Wt +/- Best Time Class W. Cap C. Cap Tdy 6m-tote 1m-tote End 30m 6m 1m 3mtk- 3mtk+ tk- tk+ TK Tag J. Comment T. Comment" [ref=e102]:
+                - cell "No." [ref=e103]:
+                  - generic [ref=e104]: No.
+                - cell "Origin" [ref=e105]:
+                  - generic [ref=e106]: Origin
+                - cell "Horse" [ref=e107]:
+                  - generic [ref=e108]: Horse
+                - cell "Age" [ref=e109]:
+                  - generic [ref=e110]: Age
+                - cell "Wt." [ref=e111]:
+                  - generic [ref=e112]: Wt.
+                - cell "Draw" [ref=e113]:
+                  - generic [ref=e114]: Draw
+                - cell "Gear" [ref=e115]:
+                  - generic [ref=e116]: Gear
+                - cell "Jockey" [ref=e117]:
+                  - generic [ref=e118]: Jockey
+                - cell "Wt +/-" [ref=e119]:
+                  - generic [ref=e120]: Wt +/-
+                - cell "Best Time" [ref=e121]:
+                  - generic [ref=e122]: Best Time
+                - cell "Class" [ref=e123]:
+                  - generic [ref=e124]: Class
+                - cell "W. Cap" [ref=e125]:
+                  - generic [ref=e126]: W. Cap
+                - cell "C. Cap" [ref=e127]:
+                  - generic [ref=e128]: C. Cap
+                - cell "Tdy" [ref=e129]:
+                  - generic [ref=e130]: Tdy
+                - cell "6m-tote" [ref=e131]:
+                  - generic [ref=e132]: 6m-tote
+                - cell "1m-tote" [ref=e133]:
+                  - generic [ref=e134]: 1m-tote
+                - cell "End" [ref=e135]:
+                  - generic [ref=e136]: End
+                - cell "30m" [ref=e137]:
+                  - generic [ref=e138]: 30m
+                - cell "6m" [ref=e139]:
+                  - generic [ref=e140]: 6m
+                - cell "1m" [ref=e141]:
+                  - generic [ref=e142]: 1m
+                - cell "3mtk-" [ref=e143]:
+                  - generic [ref=e144]: 3mtk-
+                - cell "3mtk+" [ref=e145]:
+                  - generic [ref=e146]: 3mtk+
+                - cell "tk-" [ref=e147]:
+                  - generic [ref=e148]: tk-
+                - cell "tk+" [ref=e149]:
+                  - generic [ref=e150]: tk+
+                - cell "TK" [ref=e151]:
+                  - generic [ref=e152]: TK
+                - cell "Tag" [ref=e153]:
+                  - generic [ref=e154]: Tag
+                - cell "J. Comment" [ref=e155]:
+                  - generic [ref=e156]: J. Comment
+                - cell "T. Comment" [ref=e157]:
+                  - generic [ref=e158]: T. Comment
+            - rowgroup [ref=e159]:
+              - row "1 NZ JOYFUL TREASURE 4 135 2 XB L Hewitson 11 - D - 40 - Auto T.comment — race2 row 1 [2025-10-24 10:20:24]" [ref=e160]:
+                - cell "1" [ref=e161]
+                - cell "NZ" [ref=e162]
+                - cell "JOYFUL TREASURE" [ref=e163]:
+                  - link "JOYFUL TREASURE" [ref=e164] [cursor=pointer]:
+                    - /url: /horse/1318148131858386176
+                - cell "4" [ref=e165]
+                - cell "135" [ref=e166]
+                - cell "2" [ref=e167]
+                - cell "XB" [ref=e168]
+                - cell "L Hewitson" [ref=e169]
+                - cell "11" [ref=e170]
+                - cell "-" [ref=e171]
+                - cell "D" [ref=e172]
+                - cell "-" [ref=e173]
+                - cell "40" [ref=e174]
+                - cell [ref=e175]:
+                  - textbox [ref=e176] [cursor=pointer]
+                - cell [ref=e177]:
+                  - textbox [ref=e178] [cursor=pointer]
+                - cell [ref=e179]:
+                  - textbox [ref=e180] [cursor=pointer]
+                - cell [ref=e181]:
+                  - textbox [ref=e182] [cursor=pointer]
+                - cell [ref=e183]:
+                  - textbox [ref=e184] [cursor=pointer]
+                - cell [ref=e185]:
+                  - textbox [ref=e186] [cursor=pointer]
+                - cell [ref=e187]:
+                  - textbox [ref=e188] [cursor=pointer]
+                - cell [ref=e189]:
+                  - textbox [ref=e190] [cursor=pointer]
+                - cell [ref=e191]:
+                  - textbox [ref=e192] [cursor=pointer]
+                - cell [ref=e193]:
+                  - textbox [ref=e194] [cursor=pointer]
+                - cell [ref=e195]:
+                  - textbox [ref=e196] [cursor=pointer]
+                - cell [ref=e197]:
+                  - textbox [ref=e198] [cursor=pointer]
+                - cell [ref=e199]:
+                  - img [ref=e201] [cursor=pointer]
+                - cell "-" [ref=e202]:
+                  - generic [ref=e203]: "-"
+                - cell "Auto T.comment — race2 row 1 [2025-10-24 10:20:24]" [ref=e204]:
+                  - paragraph [ref=e208] [cursor=pointer]: Auto T.comment — race2 row 1 [2025-10-24 10:20:24]
+              - row "2 NZ GLORY CLOUD 6 129 10 TT E C W Wong (-5) 5 1:09.94 D - 33 - Auto T.comment — race2 row 2 [2025-10-24 10:20:33]" [ref=e209]:
+                - cell "2" [ref=e210]
+                - cell "NZ" [ref=e211]
+                - cell "GLORY CLOUD" [ref=e212]:
+                  - link "GLORY CLOUD" [ref=e213] [cursor=pointer]:
+                    - /url: /horse/1318148092801027328
+                - cell "6" [ref=e214]
+                - cell "129" [ref=e215]
+                - cell "10" [ref=e216]
+                - cell "TT" [ref=e217]
+                - cell "E C W Wong (-5)" [ref=e218]
+                - cell "5" [ref=e219]
+                - cell "1:09.94" [ref=e220]
+                - cell "D" [ref=e221]
+                - cell "-" [ref=e222]
+                - cell "33" [ref=e223]
+                - cell [ref=e224]:
+                  - textbox [ref=e225] [cursor=pointer]
+                - cell [ref=e226]:
+                  - textbox [ref=e227] [cursor=pointer]
+                - cell [ref=e228]:
+                  - textbox [ref=e229] [cursor=pointer]
+                - cell [ref=e230]:
+                  - textbox [ref=e231] [cursor=pointer]
+                - cell [ref=e232]:
+                  - textbox [ref=e233] [cursor=pointer]
+                - cell [ref=e234]:
+                  - textbox [ref=e235] [cursor=pointer]
+                - cell [ref=e236]:
+                  - textbox [ref=e237] [cursor=pointer]
+                - cell [ref=e238]:
+                  - textbox [ref=e239] [cursor=pointer]
+                - cell [ref=e240]:
+                  - textbox [ref=e241] [cursor=pointer]
+                - cell [ref=e242]:
+                  - textbox [ref=e243] [cursor=pointer]
+                - cell [ref=e244]:
+                  - textbox [ref=e245] [cursor=pointer]
+                - cell [ref=e246]:
+                  - textbox [ref=e247] [cursor=pointer]
+                - cell [ref=e248]:
+                  - img [ref=e250] [cursor=pointer]
+                - cell "-" [ref=e251]:
+                  - generic [ref=e252]: "-"
+                - cell "Auto T.comment — race2 row 2 [2025-10-24 10:20:33]" [ref=e253]:
+                  - paragraph [ref=e257] [cursor=pointer]: Auto T.comment — race2 row 2 [2025-10-24 10:20:33]
+              - row "3 AUS RUN RUN TIMING 5 132 1 TT2 M F Poon 22 1:10.39 4 47 34 - Auto T.comment — race2 row 3 [2025-10-24 10:20:40]" [ref=e258]:
+                - cell "3" [ref=e259]
+                - cell "AUS" [ref=e260]
+                - cell "RUN RUN TIMING" [ref=e261]:
+                  - link "RUN RUN TIMING" [ref=e262] [cursor=pointer]:
+                    - /url: /horse/1318147956037356800
+                - cell "5" [ref=e263]
+                - cell "132" [ref=e264]
+                - cell "1" [ref=e265]
+                - cell "TT2" [ref=e266]
+                - cell "M F Poon" [ref=e267]
+                - cell "22" [ref=e268]
+                - cell "1:10.39" [ref=e269]
+                - cell "4" [ref=e270]
+                - cell "47" [ref=e271]
+                - cell "34" [ref=e272]
+                - cell [ref=e273]:
+                  - textbox [ref=e274] [cursor=pointer]
+                - cell [ref=e275]:
+                  - textbox [ref=e276] [cursor=pointer]
+                - cell [ref=e277]:
+                  - textbox [ref=e278] [cursor=pointer]
+                - cell [ref=e279]:
+                  - textbox [ref=e280] [cursor=pointer]
+                - cell [ref=e281]:
+                  - textbox [ref=e282] [cursor=pointer]
+                - cell [ref=e283]:
+                  - textbox [ref=e284] [cursor=pointer]
+                - cell [ref=e285]:
+                  - textbox [ref=e286] [cursor=pointer]
+                - cell [ref=e287]:
+                  - textbox [ref=e288] [cursor=pointer]
+                - cell [ref=e289]:
+                  - textbox [ref=e290] [cursor=pointer]
+                - cell [ref=e291]:
+                  - textbox [ref=e292] [cursor=pointer]
+                - cell [ref=e293]:
+                  - textbox [ref=e294] [cursor=pointer]
+                - cell [ref=e295]:
+                  - textbox [ref=e296] [cursor=pointer]
+                - cell [ref=e297]:
+                  - img [ref=e299] [cursor=pointer]
+                - cell "-" [ref=e300]:
+                  - generic [ref=e301]: "-"
+                - cell "Auto T.comment — race2 row 3 [2025-10-24 10:20:40]" [ref=e302]:
+                  - paragraph [ref=e306] [cursor=pointer]: Auto T.comment — race2 row 3 [2025-10-24 10:20:40]
+              - row "4 IRE WINNING HEART 6 132 8 B/TT H Bentley -10 1:09.86 5 24 34 - Auto T.comment — race2 row 4 [2025-10-24 10:20:48]" [ref=e307]:
+                - cell "4" [ref=e308]
+                - cell "IRE" [ref=e309]
+                - cell "WINNING HEART" [ref=e310]:
+                  - link "WINNING HEART" [ref=e311] [cursor=pointer]:
+                    - /url: /horse/1318148153786207488
+                - cell "6" [ref=e312]
+                - cell "132" [ref=e313]
+                - cell "8" [ref=e314]
+                - cell "B/TT" [ref=e315]
+                - cell "H Bentley" [ref=e316]
+                - cell "-10" [ref=e317]
+                - cell "1:09.86" [ref=e318]
+                - cell "5" [ref=e319]
+                - cell "24" [ref=e320]
+                - cell "34" [ref=e321]
+                - cell [ref=e322]:
+                  - textbox [ref=e323] [cursor=pointer]
+                - cell [ref=e324]:
+                  - textbox [ref=e325] [cursor=pointer]
+                - cell [ref=e326]:
+                  - textbox [ref=e327] [cursor=pointer]
+                - cell [ref=e328]:
+                  - textbox [ref=e329] [cursor=pointer]
+                - cell [ref=e330]:
+                  - textbox [ref=e331] [cursor=pointer]
+                - cell [ref=e332]:
+                  - textbox [ref=e333] [cursor=pointer]
+                - cell [ref=e334]:
+                  - textbox [ref=e335] [cursor=pointer]
+                - cell [ref=e336]:
+                  - textbox [ref=e337] [cursor=pointer]
+                - cell [ref=e338]:
+                  - textbox [ref=e339] [cursor=pointer]
+                - cell [ref=e340]:
+                  - textbox [ref=e341] [cursor=pointer]
+                - cell [ref=e342]:
+                  - textbox [ref=e343] [cursor=pointer]
+                - cell [ref=e344]:
+                  - textbox [ref=e345] [cursor=pointer]
+                - cell [ref=e346]:
+                  - img [ref=e348] [cursor=pointer]
+                - cell "-" [ref=e349]:
+                  - generic [ref=e350]: "-"
+                - cell "Auto T.comment — race2 row 4 [2025-10-24 10:20:48]" [ref=e351]:
+                  - paragraph [ref=e355] [cursor=pointer]: Auto T.comment — race2 row 4 [2025-10-24 10:20:48]
+              - row "5 AUS NOBLE DELUXE 4 131 11 B/TT B Avdulla - - - - 32 - Auto T.comment — race2 row 5 [2025-10-24 10:20:56]" [ref=e356]:
+                - cell "5" [ref=e357]
+                - cell "AUS" [ref=e358]
+                - cell "NOBLE DELUXE" [ref=e359]:
+                  - link "NOBLE DELUXE" [ref=e360] [cursor=pointer]:
+                    - /url: /horse/1318147938916207872
+                - cell "4" [ref=e361]
+                - cell "131" [ref=e362]
+                - cell "11" [ref=e363]
+                - cell "B/TT" [ref=e364]
+                - cell "B Avdulla" [ref=e365]
+                - cell "-" [ref=e366]
+                - cell "-" [ref=e367]
+                - cell "-" [ref=e368]
+                - cell "-" [ref=e369]
+                - cell "32" [ref=e370]
+                - cell [ref=e371]:
+                  - textbox [ref=e372] [cursor=pointer]
+                - cell [ref=e373]:
+                  - textbox [ref=e374] [cursor=pointer]
+                - cell [ref=e375]:
+                  - textbox [ref=e376] [cursor=pointer]
+                - cell [ref=e377]:
+                  - textbox [ref=e378] [cursor=pointer]
+                - cell [ref=e379]:
+                  - textbox [ref=e380] [cursor=pointer]
+                - cell [ref=e381]:
+                  - textbox [ref=e382] [cursor=pointer]
+                - cell [ref=e383]:
+                  - textbox [ref=e384] [cursor=pointer]
+                - cell [ref=e385]:
+                  - textbox [ref=e386] [cursor=pointer]
+                - cell [ref=e387]:
+                  - textbox [ref=e388] [cursor=pointer]
+                - cell [ref=e389]:
+                  - textbox [ref=e390] [cursor=pointer]
+                - cell [ref=e391]:
+                  - textbox [ref=e392] [cursor=pointer]
+                - cell [ref=e393]:
+                  - textbox [ref=e394] [cursor=pointer]
+                - cell [ref=e395]:
+                  - img [ref=e397] [cursor=pointer]
+                - cell "-" [ref=e398]:
+                  - generic [ref=e399]: "-"
+                - cell "Auto T.comment — race2 row 5 [2025-10-24 10:20:56]" [ref=e400]:
+                  - paragraph [ref=e404] [cursor=pointer]: Auto T.comment — race2 row 5 [2025-10-24 10:20:56]
+              - row "6 AUS HAPPY HORSE 7 128 6 H/P/TT Y L Chung (-2) 8 1:11.32 5 29 28 - Auto T.comment — race2 row 6 [2025-10-24 10:21:04]" [ref=e405]:
+                - cell "6" [ref=e406]
+                - cell "AUS" [ref=e407]
+                - cell "HAPPY HORSE" [ref=e408]:
+                  - link "HAPPY HORSE" [ref=e409] [cursor=pointer]:
+                    - /url: /horse/1318148384380652800
+                - cell "7" [ref=e410]
+                - cell "128" [ref=e411]
+                - cell "6" [ref=e412]
+                - cell "H/P/TT" [ref=e413]
+                - cell "Y L Chung (-2)" [ref=e414]
+                - cell "8" [ref=e415]
+                - cell "1:11.32" [ref=e416]
+                - cell "5" [ref=e417]
+                - cell "29" [ref=e418]
+                - cell "28" [ref=e419]
+                - cell [ref=e420]:
+                  - textbox [ref=e421] [cursor=pointer]
+                - cell [ref=e422]:
+                  - textbox [ref=e423] [cursor=pointer]
+                - cell [ref=e424]:
+                  - textbox [ref=e425] [cursor=pointer]
+                - cell [ref=e426]:
+                  - textbox [ref=e427] [cursor=pointer]
+                - cell [ref=e428]:
+                  - textbox [ref=e429] [cursor=pointer]
+                - cell [ref=e430]:
+                  - textbox [ref=e431] [cursor=pointer]
+                - cell [ref=e432]:
+                  - textbox [ref=e433] [cursor=pointer]
+                - cell [ref=e434]:
+                  - textbox [ref=e435] [cursor=pointer]
+                - cell [ref=e436]:
+                  - textbox [ref=e437] [cursor=pointer]
+                - cell [ref=e438]:
+                  - textbox [ref=e439] [cursor=pointer]
+                - cell [ref=e440]:
+                  - textbox [ref=e441] [cursor=pointer]
+                - cell [ref=e442]:
+                  - textbox [ref=e443] [cursor=pointer]
+                - cell [ref=e444]:
+                  - img [ref=e446] [cursor=pointer]
+                - cell "-" [ref=e447]:
+                  - generic [ref=e448]: "-"
+                - cell "Auto T.comment — race2 row 6 [2025-10-24 10:21:04]" [ref=e449]:
+                  - paragraph [ref=e453] [cursor=pointer]: Auto T.comment — race2 row 6 [2025-10-24 10:21:04]
+              - row "7 NZ WOODFIRE CHAMP 6 129 7 V K C Leung 36 1:09.53 5 18 28 - Auto T.comment — race2 row 7 [2025-10-24 10:21:11]" [ref=e454]:
+                - cell "7" [ref=e455]
+                - cell "NZ" [ref=e456]
+                - cell "WOODFIRE CHAMP" [ref=e457]:
+                  - link "WOODFIRE CHAMP" [ref=e458] [cursor=pointer]:
+                    - /url: /horse/1318148270006177024
+                - cell "6" [ref=e459]
+                - cell "129" [ref=e460]
+                - cell "7" [ref=e461]
+                - cell "V" [ref=e462]
+                - cell "K C Leung" [ref=e463]
+                - cell "36" [ref=e464]
+                - cell "1:09.53" [ref=e465]
+                - cell "5" [ref=e466]
+                - cell "18" [ref=e467]
+                - cell "28" [ref=e468]
+                - cell [ref=e469]:
+                  - textbox [ref=e470] [cursor=pointer]
+                - cell [ref=e471]:
+                  - textbox [ref=e472] [cursor=pointer]
+                - cell [ref=e473]:
+                  - textbox [ref=e474] [cursor=pointer]
+                - cell [ref=e475]:
+                  - textbox [ref=e476] [cursor=pointer]
+                - cell [ref=e477]:
+                  - textbox [ref=e478] [cursor=pointer]
+                - cell [ref=e479]:
+                  - textbox [ref=e480] [cursor=pointer]
+                - cell [ref=e481]:
+                  - textbox [ref=e482] [cursor=pointer]
+                - cell [ref=e483]:
+                  - textbox [ref=e484] [cursor=pointer]
+                - cell [ref=e485]:
+                  - textbox [ref=e486] [cursor=pointer]
+                - cell [ref=e487]:
+                  - textbox [ref=e488] [cursor=pointer]
+                - cell [ref=e489]:
+                  - textbox [ref=e490] [cursor=pointer]
+                - cell [ref=e491]:
+                  - textbox [ref=e492] [cursor=pointer]
+                - cell [ref=e493]:
+                  - img [ref=e495] [cursor=pointer]
+                - cell "-" [ref=e496]:
+                  - generic [ref=e497]: "-"
+                - cell "Auto T.comment — race2 row 7 [2025-10-24 10:21:11]" [ref=e498]:
+                  - paragraph [ref=e502] [cursor=pointer]: Auto T.comment — race2 row 7 [2025-10-24 10:21:11]
+              - row "8 NZ COLONEL 9 127 4 B2/TT K De Melo 9 1:09.47 4 35 24 - Auto T.comment — race2 row 8 [2025-10-24 10:21:19]" [ref=e503]:
+                - cell "8" [ref=e504]
+                - cell "NZ" [ref=e505]
+                - cell "COLONEL" [ref=e506]:
+                  - link "COLONEL" [ref=e507] [cursor=pointer]:
+                    - /url: /horse/1318148061930949888
+                - cell "9" [ref=e508]
+                - cell "127" [ref=e509]
+                - cell "4" [ref=e510]
+                - cell "B2/TT" [ref=e511]
+                - cell "K De Melo" [ref=e512]
+                - cell "9" [ref=e513]
+                - cell "1:09.47" [ref=e514]
+                - cell "4" [ref=e515]
+                - cell "35" [ref=e516]
+                - cell "24" [ref=e517]
+                - cell [ref=e518]:
+                  - textbox [ref=e519] [cursor=pointer]
+                - cell [ref=e520]:
+                  - textbox [ref=e521] [cursor=pointer]
+                - cell [ref=e522]:
+                  - textbox [ref=e523] [cursor=pointer]
+                - cell [ref=e524]:
+                  - textbox [ref=e525] [cursor=pointer]
+                - cell [ref=e526]:
+                  - textbox [ref=e527] [cursor=pointer]
+                - cell [ref=e528]:
+                  - textbox [ref=e529] [cursor=pointer]
+                - cell [ref=e530]:
+                  - textbox [ref=e531] [cursor=pointer]
+                - cell [ref=e532]:
+                  - textbox [ref=e533] [cursor=pointer]
+                - cell [ref=e534]:
+                  - textbox [ref=e535] [cursor=pointer]
+                - cell [ref=e536]:
+                  - textbox [ref=e537] [cursor=pointer]
+                - cell [ref=e538]:
+                  - textbox [ref=e539] [cursor=pointer]
+                - cell [ref=e540]:
+                  - textbox [ref=e541] [cursor=pointer]
+                - cell [ref=e542]:
+                  - img [ref=e544] [cursor=pointer]
+                - cell "-" [ref=e545]:
+                  - generic [ref=e546]: "-"
+                - cell "Auto T.comment — race2 row 8 [2025-10-24 10:21:19]" [ref=e547]:
+                  - paragraph [ref=e551] [cursor=pointer]: Auto T.comment — race2 row 8 [2025-10-24 10:21:19]
+              - row "9 GB TALENTS SUPREMO 6 126 3 B/TT Z Purton 5 1:09.97 4 32 22 - Auto T.comment — race2 row 9 [2025-10-24 10:21:27]" [ref=e552]:
+                - cell "9" [ref=e553]
+                - cell "GB" [ref=e554]
+                - cell "TALENTS SUPREMO" [ref=e555]:
+                  - link "TALENTS SUPREMO" [ref=e556] [cursor=pointer]:
+                    - /url: /horse/1318148177223978241
+                - cell "6" [ref=e557]
+                - cell "126" [ref=e558]
+                - cell "3" [ref=e559]
+                - cell "B/TT" [ref=e560]
+                - cell "Z Purton" [ref=e561]
+                - cell "5" [ref=e562]
+                - cell "1:09.97" [ref=e563]
+                - cell "4" [ref=e564]
+                - cell "32" [ref=e565]
+                - cell "22" [ref=e566]
+                - cell [ref=e567]:
+                  - textbox [ref=e568] [cursor=pointer]
+                - cell [ref=e569]:
+                  - textbox [ref=e570] [cursor=pointer]
+                - cell [ref=e571]:
+                  - textbox [ref=e572] [cursor=pointer]
+                - cell [ref=e573]:
+                  - textbox [ref=e574] [cursor=pointer]
+                - cell [ref=e575]:
+                  - textbox [ref=e576] [cursor=pointer]
+                - cell [ref=e577]:
+                  - textbox [ref=e578] [cursor=pointer]
+                - cell [ref=e579]:
+                  - textbox [ref=e580] [cursor=pointer]
+                - cell [ref=e581]:
+                  - textbox [ref=e582] [cursor=pointer]
+                - cell [ref=e583]:
+                  - textbox [ref=e584] [cursor=pointer]
+                - cell [ref=e585]:
+                  - textbox [ref=e586] [cursor=pointer]
+                - cell [ref=e587]:
+                  - textbox [ref=e588] [cursor=pointer]
+                - cell [ref=e589]:
+                  - textbox [ref=e590] [cursor=pointer]
+                - cell [ref=e591]:
+                  - img [ref=e593] [cursor=pointer]
+                - cell "-" [ref=e594]:
+                  - generic [ref=e595]: "-"
+                - cell "Auto T.comment — race2 row 9 [2025-10-24 10:21:27]" [ref=e596]:
+                  - paragraph [ref=e600] [cursor=pointer]: Auto T.comment — race2 row 9 [2025-10-24 10:21:27]
+              - row "10 AUS PODIUM 7 123 12 B2/TT C L Chau (-2) -5 1:09.61 5 12 18 - Auto T.comment — race2 row 10 [2025-10-24 10:21:34]" [ref=e601]:
+                - cell "10" [ref=e602]
+                - cell "AUS" [ref=e603]
+                - cell "PODIUM" [ref=e604]:
+                  - link "PODIUM" [active] [ref=e605] [cursor=pointer]:
+                    - /url: /horse/1318148056444800256
+                - cell "7" [ref=e606]
+                - cell "123" [ref=e607]
+                - cell "12" [ref=e608]
+                - cell "B2/TT" [ref=e609]
+                - cell "C L Chau (-2)" [ref=e610]
+                - cell "-5" [ref=e611]
+                - cell "1:09.61" [ref=e612]
+                - cell "5" [ref=e613]
+                - cell "12" [ref=e614]
+                - cell "18" [ref=e615]
+                - cell [ref=e616]:
+                  - textbox [ref=e617] [cursor=pointer]
+                - cell [ref=e618]:
+                  - textbox [ref=e619] [cursor=pointer]
+                - cell [ref=e620]:
+                  - textbox [ref=e621] [cursor=pointer]
+                - cell [ref=e622]:
+                  - textbox [ref=e623] [cursor=pointer]
+                - cell [ref=e624]:
+                  - textbox [ref=e625] [cursor=pointer]
+                - cell [ref=e626]:
+                  - textbox [ref=e627] [cursor=pointer]
+                - cell [ref=e628]:
+                  - textbox [ref=e629] [cursor=pointer]
+                - cell [ref=e630]:
+                  - textbox [ref=e631] [cursor=pointer]
+                - cell [ref=e632]:
+                  - textbox [ref=e633] [cursor=pointer]
+                - cell [ref=e634]:
+                  - textbox [ref=e635] [cursor=pointer]
+                - cell [ref=e636]:
+                  - textbox [ref=e637] [cursor=pointer]
+                - cell [ref=e638]:
+                  - textbox [ref=e639] [cursor=pointer]
+                - cell [ref=e640]:
+                  - img [ref=e642] [cursor=pointer]
+                - cell "-" [ref=e643]:
+                  - generic [ref=e644]: "-"
+                - cell "Auto T.comment — race2 row 10 [2025-10-24 10:21:34]" [ref=e645]:
+                  - paragraph [ref=e649] [cursor=pointer]: Auto T.comment — race2 row 10 [2025-10-24 10:21:34]
+              - row "11 NZ CAMP FIRE 5 124 5 SR/TT L Ferraris -9 1:10.71 - - 18 - Auto T.comment — race2 row 11 [2025-10-24 10:16:27]" [ref=e650]:
+                - cell "11" [ref=e651]
+                - cell "NZ" [ref=e652]
+                - cell "CAMP FIRE" [ref=e653]:
+                  - link "CAMP FIRE" [ref=e654] [cursor=pointer]:
+                    - /url: /horse/1318147970084080896
+                - cell "5" [ref=e655]
+                - cell "124" [ref=e656]
+                - cell "5" [ref=e657]
+                - cell "SR/TT" [ref=e658]
+                - cell "L Ferraris" [ref=e659]
+                - cell "-9" [ref=e660]
+                - cell "1:10.71" [ref=e661]
+                - cell "-" [ref=e662]
+                - cell "-" [ref=e663]
+                - cell "18" [ref=e664]
+                - cell [ref=e665]:
+                  - textbox [ref=e666] [cursor=pointer]
+                - cell [ref=e667]:
+                  - textbox [ref=e668] [cursor=pointer]
+                - cell [ref=e669]:
+                  - textbox [ref=e670] [cursor=pointer]
+                - cell [ref=e671]:
+                  - textbox [ref=e672] [cursor=pointer]
+                - cell [ref=e673]:
+                  - textbox [ref=e674] [cursor=pointer]
+                - cell [ref=e675]:
+                  - textbox [ref=e676] [cursor=pointer]
+                - cell [ref=e677]:
+                  - textbox [ref=e678] [cursor=pointer]
+                - cell [ref=e679]:
+                  - textbox [ref=e680] [cursor=pointer]
+                - cell [ref=e681]:
+                  - textbox [ref=e682] [cursor=pointer]
+                - cell [ref=e683]:
+                  - textbox [ref=e684] [cursor=pointer]
+                - cell [ref=e685]:
+                  - textbox [ref=e686] [cursor=pointer]
+                - cell [ref=e687]:
+                  - textbox [ref=e688] [cursor=pointer]
+                - cell [ref=e689]:
+                  - img [ref=e691] [cursor=pointer]
+                - cell "-" [ref=e692]:
+                  - generic [ref=e693]: "-"
+                - cell "Auto T.comment — race2 row 11 [2025-10-24 10:16:27]" [ref=e694]:
+                  - paragraph [ref=e698] [cursor=pointer]: Auto T.comment — race2 row 11 [2025-10-24 10:16:27]
+              - row "12 AUS WISDOM STAR 5 121 9 - M L Yeung -13 1:10.90 - - 12 - Auto T.comment — race2 row 12 [2025-10-24 10:16:34]" [ref=e699]:
+                - cell "12" [ref=e700]
+                - cell "AUS" [ref=e701]
+                - cell "WISDOM STAR" [ref=e702]:
+                  - link "WISDOM STAR" [ref=e703] [cursor=pointer]:
+                    - /url: /horse/1318147944788233472
+                - cell "5" [ref=e704]
+                - cell "121" [ref=e705]
+                - cell "9" [ref=e706]
+                - cell "-" [ref=e707]
+                - cell "M L Yeung" [ref=e708]
+                - cell "-13" [ref=e709]
+                - cell "1:10.90" [ref=e710]
+                - cell "-" [ref=e711]
+                - cell "-" [ref=e712]
+                - cell "12" [ref=e713]
+                - cell [ref=e714]:
+                  - textbox [ref=e715] [cursor=pointer]
+                - cell [ref=e716]:
+                  - textbox [ref=e717] [cursor=pointer]
+                - cell [ref=e718]:
+                  - textbox [ref=e719] [cursor=pointer]
+                - cell [ref=e720]:
+                  - textbox [ref=e721] [cursor=pointer]
+                - cell [ref=e722]:
+                  - textbox [ref=e723] [cursor=pointer]
+                - cell [ref=e724]:
+                  - textbox [ref=e725] [cursor=pointer]
+                - cell [ref=e726]:
+                  - textbox [ref=e727] [cursor=pointer]
+                - cell [ref=e728]:
+                  - textbox [ref=e729] [cursor=pointer]
+                - cell [ref=e730]:
+                  - textbox [ref=e731] [cursor=pointer]
+                - cell [ref=e732]:
+                  - textbox [ref=e733] [cursor=pointer]
+                - cell [ref=e734]:
+                  - textbox [ref=e735] [cursor=pointer]
+                - cell [ref=e736]:
+                  - textbox [ref=e737] [cursor=pointer]
+                - cell [ref=e738]:
+                  - img [ref=e740] [cursor=pointer]
+                - cell "-" [ref=e741]:
+                  - generic [ref=e742]: "-"
+                - cell "Auto T.comment — race2 row 12 [2025-10-24 10:16:34]" [ref=e743]:
+                  - paragraph [ref=e747] [cursor=pointer]: Auto T.comment — race2 row 12 [2025-10-24 10:16:34]
+```

@@ -1,0 +1,49 @@
+{
+  "name": "horse_auto_ui-project",
+  "version": "1.0.0",
+  "description": "horse racing  (horseracing-stag.td112.net) website automation testing project",
+  "main": "dist/crawler-runner.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "crawl": "npm run build && node dist/crawler-runner.js",
+    "crawl:debug": "npm run build && node dist/crawler-runner.js --debug",
+    "crawl:headless": "npm run build && node dist/crawler-runner.js --headless=true",
+    "crawl:screenshot": "npm run build && node dist/crawler-runner.js --screenshot=true",
+    "crawl:dev": "tsx crawler-runner.ts",
+    "crawl:dev:debug": "tsx crawler-runner.ts --debug",
+    "gentest": "tsx scripts/generate-tests.ts",
+    "gentest:hl": "tsx scripts/generate-highlevel.ts",
+    "gentest:scenarios": "tsx scripts/generate-scenarios.ts",
+    "gentest:generate": "tsx scripts/generate-from-scenarios.ts",
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:smoke": "npx playwright test --grep @smoke",
+    "test:regression": "npx playwright test --grep @regression",
+    "test:functional": "npx playwright test --grep @functional",
+    "test:chrome": "npx playwright test --project=chromium-desktop",
+    "test:report": "npx playwright show-report",
+    "install:browsers": "npx playwright install",
+    "install:deps": "npm install"
+  },
+  "keywords": [
+    "ecosys",
+    "ecosync",
+    "crawler",
+    "playwright",
+    "automation",
+    "testing"
+  ],
+  "author": "Mercury Automation Framework",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^20.19.19",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

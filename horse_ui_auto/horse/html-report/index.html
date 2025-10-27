@@ -1,0 +1,36 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Custom Test Report</title><style>
+    body { font-family: Segoe UI, Roboto, Arial, sans-serif; margin:16px; }
+    .chips { margin: 0 0 12px; }
+    .chip { display:inline-block; padding:4px 10px; border-radius:6px; margin-right:6px; font-weight:600; }
+    .total { background:#eee; }
+    .pass { background:#e5f7e8; color:#0a7a28; }
+    .fail { background:#fde7e7; color:#a10000; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #ddd; padding: 8px; vertical-align: top; }
+    th { background: #f6f6f6; text-align: left; }
+    .muted { color:#666; }
+    .status-passed { color:#0a7a28; font-weight:600; }
+    .status-failed { color:#a10000; font-weight:600; }
+    details { margin: 6px 0; }
+    summary { cursor: pointer; font-weight: 600; }
+    .step-fail { color:#a10000; }
+    .thumb { max-width: 420px; border: 1px solid #ddd; margin-top:6px; display:block; }
+    code { background: #f3f3f3; padding: 2px 4px; border-radius: 4px; }
+  </style></head>
+<body>
+  <h2>Summary</h2>
+  <div class="chips">
+    <span class="chip total">Total: 0</span>
+    <span class="chip pass">Passed: 0 (0.00%)</span>
+    <span class="chip fail">Failed: 0 (0.00%)</span>
+  </div>
+
+  <h2>Details</h2>
+  <table>
+    <thead>
+      <tr><th>Section</th><th>Id</th><th>Title</th><th>Steps</th><th>Expected</th><th>Status</th><th>Tester</th></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</body></html>
